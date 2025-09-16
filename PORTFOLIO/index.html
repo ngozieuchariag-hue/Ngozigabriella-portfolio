@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gabriella — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gabriella</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a class="nav-item active" href="index.html">Home</a></li>
+          <li><a class="nav-item" href="about.html">About</a></li>
+          <li><a class="nav-item" href="services.html">Services</a></li>
+          <li><a class="nav-item" href="skills.html">Skills</a></li>
+          <li><a class="nav-item" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner container">
+        <div class="profile-block">
+          <img src="profile.jpg" alt="Gabriella — profile" class="profile-pic">
+          <h1 class="hero-title">Hi — I’m <span class="accent">Gabriella</span></h1>
+          <p class="hero-sub">Creative Web Developer · Designer · Problem Solver</p>
+
+          <div class="hero-cta">
+            <a class="btn" href="projects.html" hidden>See Projects</a>
+            <a class="btn btn-outline" href="about.html">Learn More</a>
+          </div>
+        </div>
+
+        <div class="media-block">
+          <video class="intro-video" controls preload="metadata" poster="">
+            <source src="intro.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+
+         
+        
+      </div>
+    </section>
+
+    <!-- Optional short projects section (keeps Home useful even without a separate projects page) -->
+    <section class="projects-preview container">
+      <h2 class="section-title">Selected Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="project1.jpg" alt="">
+          <h3>Portfolio Website</h3>
+          <p>Bold, colorful personal portfolio with animations.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="project2.jpg" alt="">
+          <h3>E-commerce Store</h3>
+          <p>Responsive online store experience.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="project3.jpg" alt="">
+          <h3>Landing Page</h3>
+          <p>Conversion focused, bold hero section.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Gabriella | Built with ❤</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
